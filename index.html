@@ -212,7 +212,7 @@
           iconSizes: '28px',
           iconAlt: 'Outline of the African continent',
           tooltip:
-            '4 years developing agri-fintech products for smallholder farmers in sub-Saharan Africa.',
+            '5 years developing agri-fintech products for smallholder farmers in sub-Saharan Africa.',
         },
         {
           id: 'google',
@@ -236,15 +236,15 @@
             '2 years in UT Austin’s CS PhD program studying cryptography. Published at CRYPTO 2018.',
         },
         {
-          id: 'windmill',
-          label: 'Netherlands',
-          emoji: '🌬️',
-          icon: './assets/windmill-32.png',
-          iconSrcSet: './assets/windmill-32.png 32w, ./assets/windmill-64.png 64w',
+          id: 'golden-gate',
+          label: 'San Francisco',
+          emoji: '🌉',
+          icon: './assets/golden-gate-32.png',
+          iconSrcSet: './assets/golden-gate-32.png 32w, ./assets/golden-gate-64.png 64w',
           iconSizes: '28px',
-          iconAlt: 'Windmill icon',
+          iconAlt: 'Golden Gate Bridge icon',
           tooltip:
-            'Currently based out of Amsterdam; willing & able to work in the EU, US, and Kenya.',
+            'Based in San Francisco since January 2027.',
         },
         {
           id: 'art',
@@ -439,18 +439,14 @@
                 <div className="hero-main">
                   <h1 id="hero-title">A little bit about me</h1>
                   <p className="hero-lede">
-                    Mostly, I like being outside and being active. I'm currently on sabbatical and have completed a three-month
-                    solo motorbike expedition from Nairobi to Namibia. During my sabbatical, I’ve enjoyed getting back into the technical
-                    weeds: building autonomous agents, making a satirical iOS app, and following questions about agency, human control, and AI autonomy.
+                    I just moved back to the US after five years in Amsterdam and Nairobi, where I worked at a startup that provides
+                    financing, insurance, and advice to smallholder farmers in sub-Saharan Africa. I wrapped up my time overseas
+                    with a three-month solo motorcycle expedition from Nairobi to Namibia in the summer of 2026.
+                    Mostly, I like being active, outside, or underwater: my main outlets are running and freediving.
                     <br />
                     <br />
                     My career has taken me from cryptography research and security engineering at Google and Microsoft to data,
-                    product, and business leadership at Apollo Agriculture, serving smallholder farmers in Kenya and Zambia.
-                    I moved to Apollo to get closer to the people affected by the work and take broader responsibility for outcomes.
-                    Now I want to apply that combination of technical depth and practical leadership to building safe, secure AI deployments that have a real positive impact.
-                    <br />
-                    <br />
-                    Available to start beginning January 2027. Open to Seattle or San Francisco.
+                    product, and business leadership at Apollo Agriculture. Now, I'm building safe, secure, &amp; confidential AI systems.
                   </p>
                   <div className="hero-actions">
                     <a href="#about" className="button-primary">About &amp; CV</a>
@@ -674,35 +670,42 @@
                         <a href="https://thehumanfund.ai" className="project-link" target="_blank" rel="noopener">thehumanfund.ai ↗</a>
                         <a href="https://github.com/ahrussell/costanza" className="project-link" target="_blank" rel="noopener">GitHub ↗</a>
                         <a href="./writing/costanza" className="project-link">Write-up →</a>
-                        <a href="./papers/architectural-incorrigibility.pdf" className="project-link" target="_blank" rel="noopener">Research paper ↗</a>
                       </div>
                     </div>
                   </article>
-                  <article className="project-larry cv-column project-card project-card-wrap">
+                  <article className="project-iwny cv-column project-card">
+                    <img
+                      src="./assets/iwny-w70.png"
+                      srcSet="./assets/iwny-w70.png 70w, ./assets/iwny-w140.png 140w"
+                      sizes="70px"
+                      alt="It Was Never You app illustration"
+                      className="project-card-image"
+                      loading="lazy"
+                      decoding="async"
+                    />
                     <div className="project-card-body">
-                    <h3 className="cv-subheading">Larry</h3>
-                    <p className="project-card-subtitle"><em>An experiment in AI selfhood · Working prototype</em></p>
-                    <a href="./writing/larry/" className="project-card-link" aria-label="Larry project overview">
-                      <img src="./assets/larry-mirror-w200.png" srcSet="./assets/larry-mirror-w100.png 100w, ./assets/larry-mirror-w200.png 200w, ./assets/larry-mirror-w300.png 300w" sizes="(max-width: 520px) 100px, 150px" alt="Costanza holding his own marionette controller and looking into a mirror at a stringless reflection" className="project-card-image" loading="lazy" decoding="async" />
-                    </a>
-                    <p>Coding harnesses gave LLMs agency; Larry explores whether an architecture can give an agent a “self.”</p>
-                    <p>I’m building Costanza’s successor to investigate robust agency and its implications for AI safety and moral patienthood. Larry combines private state and timelock-encrypted transcripts, agent-authored capabilities, paid human tasks verified by attested witness programs, and revision governance requiring agent consent. I retain human shutdown and veto powers.</p>
-                    <p>Testing and deployment validation underway.</p>
-                    <div className="project-card-links">
-                      <a href="./writing/larry/" className="project-link">Project overview →</a>
+                      <h3 className="cv-subheading">
+                        It Was Never You
+                        <span className="project-card-tagline"> · Re-write their wrongs.</span>
+                      </h3>
+                      <blockquote className="project-card-quote">
+                        <p>“Timeline-maxxing for the nostalgia-pilled. Ditch your NPC ex and replace them with your new main in just a few taps.”</p>
+                      </blockquote>
+                      <p className="project-card-desc">
+                        An iOS app as a satirical art piece: use generative AI to replace a selected person in photographs.
+                        Explores how AI image manipulation can undermine personal identity and history as well as the public record.
+                      </p>
+                      <div className="project-card-links">
+                        <a href="https://itwasneveryou.app" className="project-link" target="_blank" rel="noopener">itwasneveryou.app ↗</a>
+                        <a href="https://apps.apple.com/us/app/it-was-never-you/id6759825905" className="project-link" target="_blank" rel="noopener">App Store ↗</a>
+                      </div>
                     </div>
-                  </div>
                   </article>
                   </div>
                   <div className="project-stack">
                   <article className="project-writing cv-column">
                     <h3 className="cv-subheading">Writing</h3>
                     <ul className="writing-list">
-                      <li>
-                        <a href="./papers/architectural-incorrigibility.pdf" className="writing-list-title text-link" target="_blank" rel="noopener">Architectural Incorrigibility: AI Agent Self-Governance through Smart Contracts and Verifiable Computation</a>
-                        <span className="writing-list-meta">September 2026 · Research manuscript · Short version submitted to Financial Cryptography 2027</span>
-                        <span className="writing-list-meta">A formal, graded model of agent self-governance. Uses cryptographic primitives to tamper-proof an agent’s configuration, inputs, and execution, even against its operator.</span>
-                      </li>
                       <li>
                         <a href="https://andrewrussell.substack.com/p/mischief-and-the-hard-problem-of" className="writing-list-title text-link" target="_blank" rel="noopener">Mischief and the hard problem of alignment</a>
                         <span className="writing-list-meta">September 2026 · Where does mischief belong in a world with superpowerful AI?</span>
@@ -716,29 +719,6 @@
                         <span className="writing-list-meta">April 2026 · The architecture behind Costanza: an experiment in incorrigibility, untrusted execution, and agent sovereignty.</span>
                       </li>
                     </ul>
-                  </article>
-                  <article className="project-iwny cv-column project-card">
-                    <img
-                      src="./assets/iwny-w70.png"
-                      srcSet="./assets/iwny-w70.png 70w, ./assets/iwny-w140.png 140w"
-                      sizes="70px"
-                      alt="It Was Never You app illustration"
-                      className="project-card-image"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                    <div className="project-card-body">
-                      <h3 className="cv-subheading">It Was Never You</h3>
-                      <p className="project-card-subtitle"><em>Re-write their wrongs.</em></p>
-                      <p className="project-card-desc">
-                        An iOS app as a satirical art piece: use generative AI to replace a selected person in photographs.
-                        Explores how AI image manipulation can undermine personal identity and history as well as the public record.
-                      </p>
-                      <div className="project-card-links">
-                        <a href="https://itwasneveryou.app" className="project-link" target="_blank" rel="noopener">itwasneveryou.app ↗</a>
-                        <a href="https://apps.apple.com/us/app/it-was-never-you/id6759825905" className="project-link" target="_blank" rel="noopener">App Store ↗</a>
-                      </div>
-                    </div>
                   </article>
                   <article className="project-vor cv-column project-card">
                     <img

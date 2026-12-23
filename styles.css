@@ -637,15 +637,29 @@ body {
   margin: 0 0 0.6rem;
 }
 
-.project-card-subtitle {
+.project-card-tagline {
+  font-family: var(--font-body);
   font-size: 0.72rem;
-  color: var(--text-muted);
+  font-weight: 400;
   font-style: italic;
-  margin: -0.3rem 0 0.4rem;
+  color: var(--text-muted);
 }
 
 .project-card-desc {
   font-size: 0.78rem;
+}
+
+.project-card-quote {
+  margin: 0 0 0.6rem;
+  padding: 0.1rem 0 0.1rem 0.7rem;
+  border-left: 1px solid var(--accent);
+  font-size: 0.78rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.project-card-quote p {
+  margin: 0;
 }
 
 .bullet-list li {
@@ -833,7 +847,6 @@ body {
     display: contents;
   }
 
-  .project-larry { order: 2; }
   .project-costanza { order: 1; }
   .project-vor { order: 5; }
   .project-iwny { order: 3; }
